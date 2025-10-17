@@ -63,9 +63,9 @@ function duplicateSelection(editor: vscode.TextEditor) {
     });
     
     // Reset the cursor position if it was moved to the next line.
-    if(isLastLine === false) {
-        return;
-    }
-    const previousSelectionEnd = new vscode.Position(lineIndex, selectionEnd.character);
-    editor.selection = new vscode.Selection(selection.start, previousSelectionEnd);    
+    //if(isLastLine === false) {
+    //    return;
+    //}
+    //const previousSelectionEnd = new vscode.Position(lineIndex, selectionEnd.character);
+    //editor.selection = new vscode.Selection(selection.start, previousSelectionEnd);    
 }
